@@ -1,0 +1,43 @@
+# OS and IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+*.user
+*.suo
+*.lscache
+
+# Local secrets and configuration
+Android/local.properties
+Android/app/google-services.json
+Backend/**/appsettings.Local.json
+*.jks
+*.keystore
+.env
+.env.*
+!.env.example
+
+# Generated dependencies and build output
+**/.gradle/
+**/node_modules/
+**/bin/
+**/obj/
+**/build/
+**/dist/
+Backend/build-verify/
+captures/
+*.apk
+*.aab
+*.log
+
+# Project documentation, diagrams, screenshots, and generated captures
+docs/
+app_photos/
+/android-smoke-*.png
+/window*.xml
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp

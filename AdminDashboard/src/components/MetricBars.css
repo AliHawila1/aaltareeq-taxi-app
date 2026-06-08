@@ -1,0 +1,36 @@
+.chart-panel {
+  background: white;
+  border: 1px solid #dbe4e1;
+  border-radius: 8px;
+  display: grid;
+  gap: 18px;
+  min-height: 280px;
+  padding: 18px;
+}
+
+.chart-panel h2 {
+  font-size: 18px;
+}
+
+.bars {
+  align-items: end;
+  display: flex;
+  gap: 18px;
+  height: 190px;
+}
+
+.bar {
+  align-items: center;
+  display: grid;
+  gap: 8px;
+  height: 100%;
+  justify-items: center;
+}
+
+.bar span {
+  background: #12b886;
+  border-radius: 6px 6px 0 0;
+  display: block;
+  min-height: 8px;
+  width: 54px;
+}

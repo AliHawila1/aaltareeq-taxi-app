@@ -1,0 +1,30 @@
+.sidebar {
+  background: #102421;
+  color: #f8fafc;
+  padding: 24px 18px;
+}
+
+.sidebar-nav {
+  display: grid;
+  gap: 8px;
+}
+
+.nav-button {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  border-radius: 7px;
+  color: #cfe0dc;
+  display: inline-flex;
+  gap: 8px;
+  justify-content: flex-start;
+  min-height: 38px;
+  padding: 0 12px;
+  width: 100%;
+}
+
+.nav-button.active,
+.nav-button:hover {
+  background: #1c3a35;
+  color: white;
+}

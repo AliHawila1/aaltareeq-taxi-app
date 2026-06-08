@@ -1,0 +1,4 @@
+ALTER TABLE rides
+    ADD COLUMN IF NOT EXISTS eta_seconds INTEGER,
+    ADD COLUMN IF NOT EXISTS eta_distance_meters INTEGER,
+    ADD COLUMN IF NOT EXISTS eta_updated_at TIMESTAMPTZ;

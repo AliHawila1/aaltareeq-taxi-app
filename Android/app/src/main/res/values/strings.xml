@@ -1,0 +1,185 @@
+
+<resources>
+
+    <string name="app_name">Aaltareeq</string>
+
+    <string name="driver_dashboard">Driver dashboard</string>
+
+    <string name="end_trip_and_mark_cash_paid">End trip and mark cash paid</string>
+
+    <string name="online">Online</string>
+
+    <string name="start_trip">Accept ride</string>
+
+    <string name="confirm_cash_ride">Confirm cash ride</string>
+
+    <string name="destination">Destination</string>
+
+    <string name="pickup_location">Pickup location</string>
+
+    <string name="create_account">Create account</string>
+
+    <string name="full_name">Full name</string>
+
+    <string name="email">Email</string>
+
+    <string name="phone_number">Phone number</string>
+
+    <string name="password">Password</string>
+
+    <string name="register">Register</string>
+
+    <string name="aaltareeq">Aaltareeq</string>
+
+    <string name="email_or_phone_number">Email or phone number</string>
+
+    <string name="rider">Rider</string>
+
+    <string name="driver">Driver</string>
+
+    <string name="login">Login</string>
+
+    <string name="driver_license">Driver license</string>
+
+    <string name="vehicle_type">Vehicle type</string>
+
+    <string name="vehicle_number">Vehicle number</string>
+
+    <string name="trip_directions">Trip directions</string>
+
+    <string name="route_loading">Loading route</string>
+
+    <string name="route_unavailable">Route unavailable. Showing pickup and destination.</string>
+
+    <string name="driver_location">Driver location</string>
+
+    <string name="driver_current_location">Driver current location</string>
+
+    <string name="location_loading">Loading your current location</string>
+
+    <string name="location_permission_needed">Location permission is needed to show where you are.</string>
+
+    <string name="location_unavailable">Current location is unavailable. In the emulator, set a location from Extended controls &gt; Location, then reopen this screen.</string>
+
+    <string name="showing_current_location">Showing your current location.</string>
+
+    <string name="current_location">Current location</string>
+
+    <string name="destination_required">Enter a destination before confirming the ride.</string>
+
+    <string name="destination_not_found">Could not find that destination. Try a more complete address.</string>
+
+    <string name="ride_notifications">Ride notifications</string>
+
+    <string name="no_ride_requests">No assigned ride requests yet. Go online, then refresh.</string>
+
+    <string name="refresh_ride_requests">Refresh ride requests</string>
+
+    <string name="route_ready">Route loaded from pickup to destination.</string>
+
+    <string name="pickup_marker">Pickup</string>
+
+    <string name="destination_marker">Destination</string>
+
+    <string name="using_default_beirut_location">No emulator GPS fix found. Using Beirut as the driver location for testing.</string>
+
+    <string name="back_to_dashboard">Back</string>
+
+    <string name="back_to_trip">Back to trip</string>
+
+    <string name="mark_cash_paid">Mark paid</string>
+
+    <string name="ride_marked_paid">Ride completed and cash payment marked paid.</string>
+
+    <string name="profile_picture">Profile picture</string>
+
+    <string name="phone_number_unavailable">No phone number</string>
+
+    <string name="login_subtitle">Reliable rides, clear trips, cash payment.</string>
+
+    <string name="welcome_back">Welcome back</string>
+
+    <string name="create_account_subtitle">Set up your rider or driver account.</string>
+
+    <string name="where_to">Where are you going?</string>
+
+    <string name="driver_rating">Rating: %1$.1f/5 (%2$d)</string>
+
+    <string name="rating_not_available">Rating: No ratings yet</string>
+
+    <string name="rate_driver_title">Rate your driver</string>
+
+    <string name="submit_rating">Submit rating</string>
+
+    <string name="rating_saved">Thanks, your rating was saved.</string>
+
+    <string name="other_party_location">Other party location</string>
+
+    <string name="trip_started_auto">Driver arrived. Trip started automatically.</string>
+
+    <string name="track_your_trip">Track your trip</string>
+
+    <string name="trip_price">Trip price: %1$s</string>
+
+    <string name="driver_arriving_eta">Driver arriving in %1$s</string>
+
+    <string name="trip_arriving_eta">Arriving in %1$s</string>
+
+    <string name="pickup_eta">Pickup in %1$s</string>
+
+    <string name="destination_eta">Destination in %1$s</string>
+
+    <string name="back">Back</string>
+
+    <string name="driver_on_the_way">Driver is on the way.</string>
+
+    <string name="trip_in_progress">Trip in progress.</string>
+
+    <string name="trip_completed">Trip completed.</string>
+
+    <string name="logout">Logout</string>
+
+    <string name="call_rider">Call rider: %1$s</string>
+
+    <string name="call_driver">Call driver: %1$s</string>
+
+    <string name="nav_home">Home</string>
+
+    <string name="nav_history">History</string>
+
+    <string name="nav_account">Account</string>
+
+    <string name="ride_history">Ride history</string>
+
+    <string name="no_rides_history">No completed or cancelled rides yet.</string>
+
+    <string name="account">Account</string>
+
+    <string name="edit_profile">Edit profile</string>
+
+    <string name="profile_saved">Profile saved.</string>
+
+    <string name="full_name_required">Full name is required.</string>
+
+    <string name="cancel_ride">Cancel ride</string>
+
+    <string name="waiting_for_driver">Waiting for a driver.</string>
+
+    <string name="ride_cancelled">Ride cancelled.</string>
+
+    <string name="driver_trip_history">Trip history</string>
+
+    <string name="no_driver_trip_history">No completed or cancelled trips yet.</string>
+
+    <string name="view_trip_history">View trip history</string>
+
+    <string name="picked_up_rider">Picked up rider</string>
+
+    <string name="route_to_rider_ready">Route to rider is ready.</string>
+
+    <string name="route_to_destination_ready">Route to destination is ready.</string>
+
+    <string name="go_to_rider">Go to the rider pickup point.</string>
+
+    <string name="save_profile">save profile</string>
+</resources>

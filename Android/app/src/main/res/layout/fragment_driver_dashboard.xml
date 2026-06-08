@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_background"
+    android:fillViewport="true">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/driver_dashboard"
+        android:textColor="@color/text_primary"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_panel"
+        android:elevation="3dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+
+        <ImageView
+            android:id="@+id/profileImage"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:background="@drawable/bg_profile_photo"
+            android:clipToOutline="true"
+            android:contentDescription="@string/profile_picture"
+            android:padding="14dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_profile_placeholder" />
+
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+
+            <TextView
+                android:id="@+id/profileName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+
+            <TextView
+                android:id="@+id/profilePhone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="@color/text_secondary"
+                android:textSize="14sp" />
+
+
+            <TextView
+                android:id="@+id/profileRating"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/rating_not_available"
+                android:textColor="@color/text_secondary"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+
+        <Button
+            android:id="@+id/logoutButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_outline_button"
+            android:minHeight="44dp"
+            android:text="@string/logout"
+            android:textColor="@color/brand_primary" />
+    </LinearLayout>
+
+
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/onlineSwitch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/bg_soft_card"
+        android:buttonTint="@color/brand_primary"
+        android:minHeight="48dp"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:textColor="@color/text_primary"
+        android:text="@string/online" />
+
+
+    <TextView
+        android:id="@+id/rideRequestSummary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_panel"
+        android:elevation="3dp"
+        android:lineSpacingExtra="3dp"
+        android:padding="18dp"
+        android:text="@string/no_ride_requests"
+        android:textColor="@color/text_primary"
+        android:textSize="16sp" />
+
+
+    <TextView
+        android:id="@+id/callRiderButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_outline_button"
+        android:gravity="center"
+        android:minHeight="48dp"
+        android:padding="12dp"
+        android:textColor="@color/brand_primary"
+        android:visibility="gone" />
+
+
+    <Button
+        android:id="@+id/startTripButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_primary_button"
+        android:minHeight="52dp"
+        android:textColor="@color/on_primary"
+        android:text="@string/start_trip" />
+
+
+    <Button
+        android:id="@+id/endTripButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_outline_button"
+        android:minHeight="52dp"
+        android:textColor="@color/brand_primary"
+        android:text="@string/refresh_ride_requests" />
+
+
+    <Button
+        android:id="@+id/backToTripButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_outline_button"
+        android:minHeight="52dp"
+        android:text="@string/back_to_trip"
+        android:textColor="@color/brand_primary" />
+
+
+    <Button
+        android:id="@+id/viewDriverHistoryButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_outline_button"
+        android:minHeight="52dp"
+        android:text="@string/view_trip_history"
+        android:textColor="@color/brand_primary" />
+    </LinearLayout>
+</ScrollView>

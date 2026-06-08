@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Aaltareeq.Api/Aaltareeq.Api.csproj" />
+  <Project Path="Aaltareeq.Application/Aaltareeq.Application.csproj" />
+  <Project Path="Aaltareeq.Domain/Aaltareeq.Domain.csproj" />
+  <Project Path="Aaltareeq.Infrastructure/Aaltareeq.Infrastructure.csproj" />
+</Solution>

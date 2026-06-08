@@ -1,0 +1,27 @@
+
+<resources>
+
+    <color name="brand_primary">#00574D</color>
+
+    <color name="brand_primary_dark">#003F38</color>
+
+    <color name="brand_primary_light">#E9F4F1</color>
+
+    <color name="brand_accent">#D99B2B</color>
+
+    <color name="app_background">#F4F7F6</color>
+
+    <color name="surface">#FFFFFF</color>
+
+    <color name="surface_alt">#F8FAF9</color>
+
+    <color name="surface_border">#D7DCE1</color>
+
+    <color name="text_primary">#111827</color>
+
+    <color name="text_secondary">#4B5563</color>
+
+    <color name="text_muted">#6B7280</color>
+
+    <color name="on_primary">#FFFFFF</color>
+</resources>

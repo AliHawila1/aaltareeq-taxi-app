@@ -1,0 +1,32 @@
+.brand {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.brand.large {
+  margin-bottom: 28px;
+}
+
+.brand strong,
+.brand span {
+  display: block;
+}
+
+.brand span {
+  color: #b7c9c4;
+  font-size: 14px;
+}
+
+.brand-mark {
+  align-items: center;
+  background: #12b886;
+  border-radius: 8px;
+  color: #06221b;
+  display: grid;
+  font-weight: 800;
+  height: 40px;
+  place-items: center;
+  width: 40px;
+}

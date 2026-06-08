@@ -1,0 +1,47 @@
+.login-screen {
+  align-items: center;
+  display: grid;
+  min-height: 100vh;
+  padding: 24px;
+  place-items: center;
+}
+
+.login-panel {
+  background: white;
+  border: 1px solid #dbe4e1;
+  border-radius: 8px;
+  display: grid;
+  gap: 16px;
+  max-width: 420px;
+  padding: 28px;
+  width: 100%;
+}
+
+.login-panel label {
+  color: #52615d;
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.login-panel input {
+  border: 1px solid #ccd8d4;
+  border-radius: 7px;
+  min-height: 42px;
+  outline: 0;
+  padding: 0 12px;
+  width: 100%;
+}
+
+.primary {
+  align-items: center;
+  background: #0f766e;
+  border: 0;
+  border-radius: 7px;
+  color: white;
+  display: inline-flex;
+  justify-content: center;
+  min-height: 38px;
+  padding: 0 12px;
+  width: 100%;
+}

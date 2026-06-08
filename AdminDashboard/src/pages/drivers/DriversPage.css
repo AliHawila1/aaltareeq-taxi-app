@@ -1,0 +1,28 @@
+.drivers-page {
+  display: grid;
+  gap: 20px;
+}
+
+.driver-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.driver-actions button {
+  align-items: center;
+  background: #e8f2ef;
+  border: 0;
+  border-radius: 7px;
+  color: #15332e;
+  display: inline-flex;
+  gap: 8px;
+  justify-content: center;
+  min-height: 38px;
+  padding: 0 12px;
+}
+
+.driver-actions button:disabled {
+  cursor: progress;
+  opacity: 0.55;
+}
